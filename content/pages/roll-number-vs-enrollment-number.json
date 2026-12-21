@@ -1,0 +1,101 @@
+{
+ "order": 9,
+ "slug": "roll-number-vs-enrollment-number",
+ "title_en": "Roll number vs enrollment number at RU: which one goes where",
+ "title_hi": "RU में रोल नंबर बनाम एनरोलमेंट नंबर: कौन-सा कहाँ लगेगा",
+ "meta_en": "Clear the most common Rajasthan University form mistake: when to use your enrollment number and when to use your exam roll number.",
+ "meta_hi": "राजस्थान यूनिवर्सिटी के फॉर्म की सबसे आम गलती से बचें: एनरोलमेंट नंबर कब और परीक्षा रोल नंबर कब इस्तेमाल करें।",
+ "sections": [
+  {
+   "h_en": "The short answer",
+   "h_hi": "सीधा जवाब",
+   "en": [
+    {
+     "table": {
+      "head": [
+       "Task",
+       "Use"
+      ],
+      "rows": [
+       [
+        "Exam form",
+        "Enrollment number (first year: as the form asks)"
+       ],
+       [
+        "Result check",
+        "Roll number of that exam"
+       ],
+       [
+        "Revaluation",
+        "Roll number of that exam"
+       ],
+       [
+        "Migration / degree / marksheet correction",
+        "Enrollment number"
+       ],
+       [
+        "Admit card download",
+        "Details used in exam form"
+       ]
+      ]
+     }
+    },
+    "Enrollment number is issued once and stays for your whole course. Roll number is issued for each exam and changes every time. When in doubt, follow the exact field label on the form."
+   ],
+   "hi": [
+    {
+     "table": {
+      "head": [
+       "काम",
+       "क्या लगेगा"
+      ],
+      "rows": [
+       [
+        "परीक्षा फॉर्म",
+        "एनरोलमेंट नंबर (पहला साल: जैसा फॉर्म माँगे)"
+       ],
+       [
+        "रिज़ल्ट देखना",
+        "उसी परीक्षा का रोल नंबर"
+       ],
+       [
+        "पुनर्मूल्यांकन",
+        "उसी परीक्षा का रोल नंबर"
+       ],
+       [
+        "माइग्रेशन / डिग्री / मार्कशीट सुधार",
+        "एनरोलमेंट नंबर"
+       ],
+       [
+        "एडमिट कार्ड डाउनलोड",
+        "परीक्षा फॉर्म वाली जानकारी"
+       ]
+      ]
+     }
+    },
+    "एनरोलमेंट नंबर एक बार मिलता है और पूरे कोर्स तक रहता है। रोल नंबर हर परीक्षा के लिए नया मिलता है। शक हो तो फॉर्म के फ़ील्ड पर जो लिखा है, वही भरें।"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q_en": "I lost my enrollment number. Where do I find it?",
+   "a_en": "It is printed on earlier marksheets and the exam form copy. Your college office also has it.",
+   "q_hi": "एनरोलमेंट नंबर खो गया, कहाँ मिलेगा?",
+   "a_hi": "पिछली मार्कशीट और परीक्षा फॉर्म की कॉपी पर छपा होता है। आपके कॉलेज ऑफ़िस में भी मिल जाएगा।"
+  }
+ ],
+ "list_kind": null,
+ "official_action": null,
+ "source_url": "https://www.uniraj.ac.in/",
+ "keywords": [
+  "roll number",
+  "enrollment number",
+  "enrolment",
+  "रोल नंबर",
+  "एनरोलमेंट"
+ ],
+ "published": "2026-12-21T00:00:00+05:30",
+ "updated": "2026-12-21T00:00:00+05:30",
+ "tool_html": ""
+}

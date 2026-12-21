@@ -1,0 +1,45 @@
+{
+ "order": 3,
+ "slug": "cgpa-to-percentage",
+ "title_en": "CGPA to percentage for RU students: calculator and the right formula",
+ "title_hi": "RU छात्रों के लिए CGPA से प्रतिशत: कैलकुलेटर और सही फ़ॉर्मूला",
+ "meta_en": "Convert CGPA/SGPA to percentage for Rajasthan University NEP marksheets, using the conversion factor printed on your marksheet or ordinance.",
+ "meta_hi": "राजस्थान यूनिवर्सिटी की NEP मार्कशीट का CGPA/SGPA प्रतिशत में बदलें, उसी गुणांक से जो आपकी मार्कशीट या ऑर्डिनेंस पर लिखा है।",
+ "sections": [
+  {
+   "h_en": "Use the factor your university prints",
+   "h_hi": "यूनिवर्सिटी का लिखा गुणांक ही इस्तेमाल करें",
+   "en": [
+    "The only correct conversion is the one stated on your marksheet's reverse side or in the ordinance for your programme. Job forms and PG admissions accept that one.",
+    "If nothing is printed, many forms accept CGPA × 9.5 (a CBSE convention) or CGPA × 10. These are conventions, **not** an RU rule; write the formula you used next to the percentage on the form.",
+    "For more calculators (SGPA, percentage to CGPA, marks needed), use Pulse Tools from our network."
+   ],
+   "hi": [
+    "सही रूपांतरण वही है जो आपकी मार्कशीट के पीछे या आपके कोर्स के ऑर्डिनेंस में लिखा है। नौकरी के फॉर्म और PG एडमिशन वही मानते हैं।",
+    "अगर कुछ नहीं लिखा, तो कई फॉर्म CGPA × 9.5 (CBSE वाला तरीका) या CGPA × 10 स्वीकार करते हैं। ये सिर्फ़ प्रचलित तरीके हैं, RU का नियम **नहीं**; फॉर्म पर प्रतिशत के साथ फ़ॉर्मूला भी लिख दें।",
+    "दूसरे कैलकुलेटर (SGPA, प्रतिशत से CGPA, कितने अंक चाहिए) के लिए हमारे नेटवर्क का Pulse Tools इस्तेमाल करें।"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q_en": "SGPA or CGPA, which one goes on the form?",
+   "a_en": "CGPA is the cumulative figure across semesters; forms asking for final or aggregate percentage want CGPA. SGPA is one semester.",
+   "q_hi": "फॉर्म में SGPA भरूँ या CGPA?",
+   "a_hi": "CGPA सभी सेमेस्टर का कुल आँकड़ा है; जहाँ फ़ाइनल या कुल प्रतिशत माँगा हो, वहाँ CGPA लगेगा। SGPA सिर्फ़ एक सेमेस्टर का होता है।"
+  }
+ ],
+ "list_kind": null,
+ "official_action": null,
+ "source_url": "https://www.uniraj.ac.in/",
+ "keywords": [
+  "cgpa",
+  "sgpa",
+  "percentage",
+  "calculator",
+  "convert"
+ ],
+ "published": "2026-12-21T00:00:00+05:30",
+ "updated": "2026-12-21T00:00:00+05:30",
+ "tool_html": "<form id=\"cgpa-form\" class=\"tool\"><label for=\"cgpa\"><span class=\"lang-en\" lang=\"en\">Your CGPA (0–10)</span><span class=\"lang-hi\" lang=\"hi\">आपका CGPA (0–10)</span></label><input id=\"cgpa\" name=\"cgpa\" inputmode=\"decimal\" placeholder=\"7.4\" required><label for=\"factor\"><span class=\"lang-en\" lang=\"en\">Conversion factor (check your marksheet)</span><span class=\"lang-hi\" lang=\"hi\">गुणांक (मार्कशीट पर देखें)</span></label><select id=\"factor\" name=\"factor\"><option value=\"9.5\">× 9.5 (CBSE convention)</option><option value=\"10\">× 10</option></select><button type=\"submit\"><span class=\"lang-en\" lang=\"en\">Convert</span><span class=\"lang-hi\" lang=\"hi\">बदलें</span></button><p id=\"cgpa-out\" aria-live=\"polite\"></p></form>"
+}

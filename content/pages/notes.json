@@ -1,0 +1,58 @@
+{
+ "order": 10,
+ "slug": "notes",
+ "title_en": "RU guess papers & notes: original study material by RU Study Desk",
+ "title_hi": "RU गेस पेपर और नोट्स: RU Study Desk की मौलिक अध्ययन सामग्री",
+ "meta_en": "Original revision notes and guess-paper strategy for Rajasthan University semester exams. We publish only our own material, never copied university papers.",
+ "meta_hi": "राजस्थान यूनिवर्सिटी सेमेस्टर परीक्षाओं के लिए मौलिक रिवीज़न नोट्स और गेस पेपर की रणनीति। हम सिर्फ़ अपनी सामग्री डालते हैं, यूनिवर्सिटी के पेपर कॉपी नहीं करते।",
+ "sections": [
+  {
+   "h_en": "How we make guess papers",
+   "h_hi": "हम गेस पेपर कैसे बनाते हैं",
+   "en": [
+    "A guess paper here is a practice set built from the current syllabus units, weighted toward topics that carry long-answer questions. It is a revision tool, not a leak or a prediction promise.",
+    "- Start with the [syllabus](/nep-2020-syllabus/) units for your paper.",
+    "- Write one long answer per unit in exam conditions; time yourself.",
+    "- Revise the scheme page so you know how many questions to attempt from each section."
+   ],
+   "hi": [
+    "यहाँ का गेस पेपर मौजूदा सिलेबस की यूनिट से बना अभ्यास सेट है, जिसमें लंबे उत्तर वाले टॉपिक पर ज़्यादा ज़ोर होता है। यह रिवीज़न का साधन है, कोई लीक या पक्की भविष्यवाणी नहीं।",
+    "- अपने पेपर की [सिलेबस](/nep-2020-syllabus/) यूनिट से शुरू करें।",
+    "- हर यूनिट से एक लंबा उत्तर परीक्षा जैसे माहौल में लिखें; समय नापें।",
+    "- स्कीम वाला पन्ना दोहराएँ ताकि पता रहे हर सेक्शन से कितने सवाल करने हैं।"
+   ]
+  },
+  {
+   "h_en": "Preparing for SSC or other exams too?",
+   "h_hi": "SSC या दूसरी परीक्षाओं की भी तैयारी?",
+   "en": [
+    "Our network's [SSC Roadmap Hub notes](https://ssc-roadmap-hub.pages.dev/notes) cover SSC CGL/CHSL subjects, useful alongside final-year BA/B.Com prep."
+   ],
+   "hi": [
+    "हमारे नेटवर्क के [SSC Roadmap Hub नोट्स](https://ssc-roadmap-hub.pages.dev/notes) में SSC CGL/CHSL के विषय हैं, जो BA/B.Com फ़ाइनल ईयर की तैयारी के साथ काम आते हैं।"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q_en": "Do you share old university question papers?",
+   "a_en": "We link to them only where the university itself publishes them. We don't upload copies.",
+   "q_hi": "क्या आप पुराने यूनिवर्सिटी पेपर देते हैं?",
+   "a_hi": "जहाँ यूनिवर्सिटी खुद उन्हें प्रकाशित करती है, सिर्फ़ वहीं का लिंक देते हैं। कॉपी अपलोड नहीं करते।"
+  }
+ ],
+ "list_kind": null,
+ "official_action": null,
+ "source_url": "https://www.uniraj.ac.in/",
+ "keywords": [
+  "guess paper",
+  "notes",
+  "important questions",
+  "study",
+  "गेस पेपर",
+  "नोट्स"
+ ],
+ "published": "2026-12-21T00:00:00+05:30",
+ "updated": "2026-12-21T00:00:00+05:30",
+ "tool_html": ""
+}

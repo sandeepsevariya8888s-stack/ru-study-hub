@@ -1,0 +1,74 @@
+{
+ "order": 4,
+ "slug": "exam-form",
+ "title_en": "RU exam form: dates, late fee and how to fill it without mistakes",
+ "title_hi": "RU परीक्षा फॉर्म: तारीखें, लेट फीस और बिना गलती फॉर्म भरने का तरीका",
+ "meta_en": "Latest Rajasthan University exam form notices (main, back, supplementary, NEP semester) with late fee schedules, plus a checklist before you pay.",
+ "meta_hi": "राजस्थान यूनिवर्सिटी परीक्षा फॉर्म की ताज़ा सूचनाएँ (मुख्य, बैक, सप्लीमेंट्री, NEP सेमेस्टर), लेट फीस और फीस भरने से पहले की चेकलिस्ट।",
+ "sections": [
+  {
+   "h_en": "Before you pay: the desk checklist",
+   "h_hi": "फीस भरने से पहले: चेकलिस्ट",
+   "en": [
+    "- Keep your **enrollment number** ready (not the old roll number) along with the last marksheet. See [roll vs enrollment number](/roll-number-vs-enrollment-number/).",
+    "- Match your name, father's/mother's name and DOB exactly with the 10th marksheet. A mismatch here follows you onto the admit card.",
+    "- Select the right **category of exam**: regular, ex-student, due/back, supplementary. Wrong category means a wrong admit card.",
+    "- Pay once. If money is deducted but the form shows unpaid, wait for the bank to settle before paying again, and keep the transaction ID.",
+    "- Download and save the filled form and fee receipt as PDF; colleges ask for it at admit card time."
+   ],
+   "hi": [
+    "- अपना **एनरोलमेंट नंबर** (पुराना रोल नंबर नहीं) और पिछली मार्कशीट तैयार रखें। देखें [रोल नंबर बनाम एनरोलमेंट नंबर](/roll-number-vs-enrollment-number/)।",
+    "- नाम, पिता/माता का नाम और जन्मतिथि 10वीं की मार्कशीट से हूबहू मिलाएँ। यहाँ की गलती सीधे एडमिट कार्ड पर छप जाती है।",
+    "- सही **परीक्षा श्रेणी** चुनें: नियमित, पूर्व छात्र, ड्यू/बैक, सप्लीमेंट्री। गलत श्रेणी यानी गलत एडमिट कार्ड।",
+    "- फीस एक बार ही भरें। पैसा कटा पर फॉर्म अनपेड दिख रहा है तो दोबारा भरने से पहले बैंक सेटलमेंट का इंतज़ार करें और ट्रांज़ैक्शन ID सँभालकर रखें।",
+    "- भरा हुआ फॉर्म और फीस रसीद PDF में सेव करें; एडमिट कार्ड के समय कॉलेज इन्हें माँगते हैं।"
+   ]
+  },
+  {
+   "h_en": "Late fee: how slabs usually work",
+   "h_hi": "लेट फीस: स्लैब कैसे चलते हैं",
+   "en": [
+    "Exam form notices usually list a normal last date followed by one or more late-fee windows, each with its own amount. Our explainer for each notice copies those slabs exactly from the notice. If a slab isn't in the notice, we say 'Not mentioned in notice'."
+   ],
+   "hi": [
+    "परीक्षा फॉर्म की सूचना में आम तौर पर एक सामान्य अंतिम तिथि और उसके बाद एक या ज़्यादा लेट फीस अवधि होती है, हर एक की अलग राशि के साथ। हर सूचना के हमारे पेज पर ये स्लैब सूचना से हूबहू लिखे जाते हैं। जो स्लैब सूचना में नहीं, वहाँ हम 'सूचना में उल्लेख नहीं' लिखते हैं।"
+   ]
+  },
+  {
+   "h_en": "Helpline listed on the exam portal",
+   "h_hi": "परीक्षा पोर्टल पर दी गई हेल्पलाइन",
+   "en": [
+    "As shown on univraj.org when we last checked: exam form helpline 7726953531 and 9251198577, during office hours 09:00 AM to 06:00 PM (except 01:00 PM to 01:45 PM). Numbers can change; confirm on the portal."
+   ],
+   "hi": [
+    "पिछली जाँच में univraj.org पर दिखी जानकारी: परीक्षा फॉर्म हेल्पलाइन 7726953531 और 9251198577, कार्यालय समय सुबह 09:00 से शाम 06:00 तक (दोपहर 01:00 से 01:45 छोड़कर)। नंबर बदल सकते हैं; पोर्टल पर पुष्टि करें।"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q_en": "Can I edit the exam form after paying?",
+   "a_en": "Only if the university opens a correction window, which it announces by notice. Watch this page for it.",
+   "q_hi": "फीस भरने के बाद फॉर्म में सुधार हो सकता है?",
+   "a_hi": "सिर्फ़ तभी जब यूनिवर्सिटी सुधार की विंडो खोले, जिसकी सूचना जारी होती है। इसके लिए यह पेज देखते रहें।"
+  }
+ ],
+ "list_kind": "exam_form",
+ "official_action": {
+  "label_en": "Fill exam form on univraj.org",
+  "label_hi": "univraj.org पर परीक्षा फॉर्म भरें",
+  "url": "https://www.univraj.org/"
+ },
+ "source_url": "https://www.univraj.org/",
+ "keywords": [
+  "exam form",
+  "late fee",
+  "last date",
+  "supplementary",
+  "back paper",
+  "परीक्षा फॉर्म"
+ ],
+ "published": "2026-12-21T00:00:00+05:30",
+ "updated": "2026-12-21T00:00:00+05:30",
+ "tool_html": ""
+}

@@ -1,0 +1,66 @@
+{
+ "order": 2,
+ "slug": "passing-marks-guide",
+ "title_en": "RU passing marks: how to check the minimum marks rule for your course",
+ "title_hi": "RU पासिंग मार्क्स: अपने कोर्स का न्यूनतम अंक नियम कैसे देखें",
+ "meta_en": "How Rajasthan University pass rules work: where the minimum marks are written, internal vs external, grace, and what 'due paper' on your marksheet means.",
+ "meta_hi": "राजस्थान यूनिवर्सिटी में पास होने का नियम कहाँ लिखा होता है, इंटरनल-एक्सटर्नल, ग्रेस और मार्कशीट पर 'ड्यू पेपर' का मतलब।",
+ "sections": [
+  {
+   "h_en": "Where the pass rule is written",
+   "h_hi": "पास होने का नियम कहाँ लिखा है",
+   "en": [
+    "Minimum pass marks are not a single number for every course. They are set in the scheme of examination and the ordinance that applies to your programme and admission session. Open your syllabus PDF and read the scheme pages first; that is the rule your result is calculated on.",
+    "We deliberately don't print one 'passing percentage' here, because a wrong number on a pass rule costs students a year. When a notice states the rule, our explainer for that notice quotes it exactly."
+   ],
+   "hi": [
+    "पासिंग मार्क्स हर कोर्स के लिए एक ही संख्या नहीं होते। ये आपके कोर्स और एडमिशन सत्र पर लागू स्कीम ऑफ़ एग्ज़ामिनेशन और ऑर्डिनेंस में तय होते हैं। सिलेबस PDF खोलकर पहले स्कीम वाले पन्ने पढ़ें; आपका रिज़ल्ट उसी नियम से बनता है।",
+    "हम जानबूझकर यहाँ कोई एक 'पासिंग प्रतिशत' नहीं लिख रहे, क्योंकि पास के नियम पर गलत संख्या छात्र का साल बिगाड़ सकती है। जब किसी सूचना में नियम लिखा होगा, उस सूचना के हमारे पेज पर वह हूबहू मिलेगा।"
+   ]
+  },
+  {
+   "h_en": "Read your marksheet like the desk does",
+   "h_hi": "मार्कशीट ऐसे पढ़ें",
+   "en": [
+    "- Check both **paper-wise** minimum and **aggregate** minimum, if your scheme has both. Clearing the aggregate does not save a single failed paper.",
+    "- **Internal and end-semester** parts can carry separate minimums under NEP schemes; check the scheme.",
+    "- Words like **Due Paper / Back / Supplementary / Fail / Absent** decide which form you fill next. See our [revaluation & back form guide](/revaluation-back-form/).",
+    "- Name, father's name or DOB wrong on the marksheet? Get it corrected early; it blocks later forms and job verification."
+   ],
+   "hi": [
+    "- अगर आपकी स्कीम में दोनों हैं, तो **हर पेपर** का न्यूनतम और **कुल (एग्रीगेट)** न्यूनतम दोनों देखें। कुल अंक पूरे होने से किसी एक फ़ेल पेपर की भरपाई नहीं होती।",
+    "- NEP स्कीम में **इंटरनल और एंड-सेमेस्टर** के अलग-अलग न्यूनतम अंक हो सकते हैं; स्कीम में देखें।",
+    "- **Due Paper / Back / Supplementary / Fail / Absent** जैसे शब्द तय करते हैं कि अगला कौन-सा फॉर्म भरना है। हमारी [पुनर्मूल्यांकन और बैक फॉर्म गाइड](/revaluation-back-form/) देखें।",
+    "- मार्कशीट पर नाम, पिता का नाम या जन्मतिथि गलत है? जल्दी सुधरवाएँ; बाद में फॉर्म और नौकरी के वेरिफ़िकेशन में यही अटकता है।"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q_en": "Is there grace marks at RU?",
+   "a_en": "Any grace rule, if applicable, is part of the ordinance for your programme. Unless a notice or your scheme states it, assume none.",
+   "q_hi": "क्या RU में ग्रेस मार्क्स मिलते हैं?",
+   "a_hi": "अगर कोई ग्रेस नियम लागू है तो वह आपके कोर्स के ऑर्डिनेंस में होगा। जब तक सूचना या स्कीम में न लिखा हो, उस पर भरोसा न करें।"
+  },
+  {
+   "q_en": "I passed overall but one paper shows due. Am I promoted?",
+   "a_en": "Promotion rules with due papers depend on your scheme. Read the result notification for your exam, which usually explains promotion and supplementary eligibility.",
+   "q_hi": "कुल मिलाकर पास हूँ, पर एक पेपर में ड्यू है। क्या अगली क्लास में जाऊँगा?",
+   "a_hi": "ड्यू पेपर के साथ प्रमोशन का नियम आपकी स्कीम पर निर्भर है। अपनी परीक्षा का रिज़ल्ट नोटिफ़िकेशन पढ़ें, उसमें प्रमोशन और सप्लीमेंट्री की पात्रता आम तौर पर लिखी होती है।"
+  }
+ ],
+ "list_kind": "result",
+ "official_action": null,
+ "source_url": "https://www.uniraj.ac.in/",
+ "keywords": [
+  "passing marks",
+  "minimum marks",
+  "pass",
+  "due paper",
+  "grace",
+  "पासिंग"
+ ],
+ "published": "2026-12-21T00:00:00+05:30",
+ "updated": "2026-12-21T00:00:00+05:30",
+ "tool_html": ""
+}

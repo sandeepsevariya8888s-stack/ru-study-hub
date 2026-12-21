@@ -1,0 +1,48 @@
+{
+ "order": 7,
+ "slug": "admit-card",
+ "title_en": "RU admit card: release updates and download steps",
+ "title_hi": "RU एडमिट कार्ड: जारी होने की अपडेट और डाउनलोड का तरीका",
+ "meta_en": "Rajasthan University admit card release notices and step-by-step download help, plus what to do if details are wrong.",
+ "meta_hi": "राजस्थान यूनिवर्सिटी एडमिट कार्ड जारी होने की सूचनाएँ, डाउनलोड का तरीका और गलत जानकारी होने पर क्या करें।",
+ "sections": [
+  {
+   "h_en": "Download steps",
+   "h_hi": "डाउनलोड कैसे करें",
+   "en": [
+    "- Admit cards are downloaded on the official exam portal, [univraj.org](https://www.univraj.org/), with the details you used in the exam form. We can't download it for you and never ask for your login.",
+    "- Check photo, signature, exam centre, paper list and category before the first exam.",
+    "- Wrong name/DOB/paper? Go to your college or exam centre with the exam form copy and fee receipt as early as possible."
+   ],
+   "hi": [
+    "- एडमिट कार्ड आधिकारिक परीक्षा पोर्टल [univraj.org](https://www.univraj.org/) पर, परीक्षा फॉर्म वाली जानकारी से डाउनलोड होता है। हम इसे आपके लिए डाउनलोड नहीं करते और कभी आपका लॉगिन नहीं माँगते।",
+    "- पहली परीक्षा से पहले फ़ोटो, हस्ताक्षर, परीक्षा केंद्र, पेपर लिस्ट और श्रेणी जाँच लें।",
+    "- नाम/जन्मतिथि/पेपर गलत है? परीक्षा फॉर्म की कॉपी और फीस रसीद लेकर जल्दी से जल्दी अपने कॉलेज या परीक्षा केंद्र जाएँ।"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q_en": "The roll number on the admit card is different from last year. Is that normal?",
+   "a_en": "Yes. Roll numbers are issued per exam; your enrollment number stays the same. See our roll vs enrollment guide.",
+   "q_hi": "एडमिट कार्ड का रोल नंबर पिछले साल से अलग है, क्या ये सही है?",
+   "a_hi": "हाँ। रोल नंबर हर परीक्षा के लिए नया मिलता है; एनरोलमेंट नंबर वही रहता है। हमारी रोल बनाम एनरोलमेंट गाइड देखें।"
+  }
+ ],
+ "list_kind": "admit_card",
+ "official_action": {
+  "label_en": "Download admit card on univraj.org",
+  "label_hi": "univraj.org पर एडमिट कार्ड डाउनलोड करें",
+  "url": "https://www.univraj.org/"
+ },
+ "source_url": "https://www.univraj.org/",
+ "keywords": [
+  "admit card",
+  "hall ticket",
+  "प्रवेश पत्र",
+  "एडमिट कार्ड"
+ ],
+ "published": "2026-12-21T00:00:00+05:30",
+ "updated": "2026-12-21T00:00:00+05:30",
+ "tool_html": ""
+}

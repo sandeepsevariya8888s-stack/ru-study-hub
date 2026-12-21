@@ -1,0 +1,33 @@
+{
+  "name": "RU Study Hub",
+  "tagline_en": "Independent study desk for Rajasthan University students",
+  "tagline_hi": "राजस्थान यूनिवर्सिटी के छात्रों के लिए स्वतंत्र स्टडी डेस्क",
+  "base_url": "https://ru-study-hub.pages.dev",
+  "cf_project_name": "ru-study-hub",
+  "desk_name": "RU Study Desk",
+  "default_lang": "hi",
+  "disclaimer_en": "RU Study Hub is an independent student portal. It is not affiliated with, endorsed by, or run by the University of Rajasthan. Always confirm dates, fees and results on the official university websites linked on every page.",
+  "disclaimer_hi": "RU Study Hub एक स्वतंत्र छात्र पोर्टल है। इसका राजस्थान विश्वविद्यालय से कोई आधिकारिक संबंध नहीं है। तारीख, फीस और रिज़ल्ट हमेशा हर पेज पर दिए गए आधिकारिक लिंक पर ज़रूर मिलान करें।",
+  "official_portals": {
+    "main": "https://www.uniraj.ac.in/",
+    "exam": "https://www.univraj.org/",
+    "result": "https://result.uniraj.ac.in/"
+  },
+  "ecosystem": [
+    {"name": "SSC Roadmap Hub", "url": "https://ssc-roadmap-hub.pages.dev/notes", "desc_en": "SSC CGL/CHSL notes & roadmap", "desc_hi": "SSC CGL/CHSL नोट्स और रोडमैप"},
+    {"name": "BharatNiyukti", "url": "", "desc_en": "Government job alerts", "desc_hi": "सरकारी नौकरी अपडेट"},
+    {"name": "Pulse Tools", "url": "", "desc_en": "CGPA to % and other calculators", "desc_hi": "CGPA से % और अन्य कैलकुलेटर"}
+  ],
+  "pulse_tools_cgpa_url": "",
+  "indexnow_endpoint": "https://api.indexnow.org/indexnow",
+  "active_season_months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "zero_post_streak_days": 5,
+  "publish_facts_only_on_ai_failure": false,
+  "max_articles_per_run": 6,
+  "combined_report_sites": [
+    {"name": "RU Study Hub", "status_url": "https://ru-study-hub.pages.dev/status.json"},
+    {"name": "SSC Roadmap Hub", "status_url": "https://ssc-roadmap-hub.pages.dev/status.json"},
+    {"name": "BharatNiyukti", "status_url": ""},
+    {"name": "Pulse Tools", "status_url": ""}
+  ]
+}

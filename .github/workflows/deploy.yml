@@ -1,0 +1,84 @@
+name: Deploy (manual edits)
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "data/**"
+      - "**.md"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ru-state
+  cancel-in-progress: false
+
+env:
+  TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+  ADMIN_TELEGRAM_CHAT_ID: ${{ secrets.ADMIN_TELEGRAM_CHAT_ID }}
+  CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+  CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+  INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Offline pipeline tests (fact lock, gate)
+        run: python tests/test_pipeline.py
+      - name: Build
+        id: build
+        run: python scripts/build.py
+      - name: Quality gate
+        id: gate
+        run: python scripts/quality_gate.py
+      - name: Ensure Cloudflare Pages project exists
+        continue-on-error: true
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages project create ru-study-hub --production-branch=main
+      - name: Deploy
+        id: deploy
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist --project-name=ru-study-hub --branch=main --commit-dirty=true
+      - name: Health check
+        id: health
+        run: python scripts/health_check.py
+      - name: Mark good + IndexNow
+        if: success()
+        run: |
+          python scripts/cf_rollback.py mark-good || true
+          python scripts/indexnow.py
+          python scripts/notify.py resolve site_down
+          python scripts/notify.py resolve deploy_failed
+      - name: Rollback + alert
+        if: failure() && steps.health.outcome == 'failure'
+        run: |
+          python scripts/cf_rollback.py rollback || true
+          python scripts/notify.py alert site_down "Deploy (manual edit)" "Health check failed after commit ${{ github.sha }}" "Rolled back. Revert or fix commit ${{ github.sha }}."
+      - name: Alert on build/gate/deploy failure
+        if: failure() && steps.health.outcome != 'failure'
+        run: python scripts/notify.py alert deploy_failed "Build/gate/deploy" "Failed on commit ${{ github.sha }} (run ${{ github.run_id }}); live site unchanged." "Open the run log; data/gate_report.json lists gate errors."
+      - name: Persist state
+        if: always()
+        run: |
+          git config user.name "ru-study-desk-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "chore(deploy): state [skip ci]"
+          for i in 1 2 3; do git pull --rebase -X ours && git push && break; sleep 5; done

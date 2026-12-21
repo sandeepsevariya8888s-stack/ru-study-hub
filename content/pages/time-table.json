@@ -1,0 +1,52 @@
+{
+ "order": 6,
+ "slug": "time-table",
+ "title_en": "RU time table: latest exam schedules and how to read them",
+ "title_hi": "RU टाइम टेबल: ताज़ा परीक्षा कार्यक्रम और उन्हें पढ़ने का तरीका",
+ "meta_en": "Latest Rajasthan University exam time tables for UG/PG semester and annual exams, with tips to spot paper codes and clashing dates.",
+ "meta_hi": "राजस्थान यूनिवर्सिटी के UG/PG सेमेस्टर और वार्षिक परीक्षा के ताज़ा टाइम टेबल, पेपर कोड पढ़ने और टकराती तारीख पहचानने के टिप्स के साथ।",
+ "sections": [
+  {
+   "h_en": "Reading a time table without missing a paper",
+   "h_hi": "टाइम टेबल ऐसे पढ़ें कि कोई पेपर न छूटे",
+   "en": [
+    "- Search the PDF by your **paper code**, not just the subject name; two papers of one subject can sit on different days.",
+    "- Note the **shift** (morning/evening). Time tables often print both on one page.",
+    "- Check for a **revised** time table before the exam. When the university amends one, our explainer shows an update note with what changed.",
+    "- Two papers on the same date and shift? Report it to your college at once; clash notices are issued by the university."
+   ],
+   "hi": [
+    "- PDF में सिर्फ़ विषय का नाम नहीं, अपना **पेपर कोड** सर्च करें; एक ही विषय के दो पेपर अलग दिन हो सकते हैं।",
+    "- **पारी** (सुबह/शाम) नोट करें। अक्सर दोनों एक ही पन्ने पर छपी होती हैं।",
+    "- परीक्षा से पहले **संशोधित** टाइम टेबल ज़रूर देखें। यूनिवर्सिटी बदलाव करती है तो हमारे पेज पर अपडेट नोट में बदलाव दिखता है।",
+    "- एक ही तारीख और पारी में दो पेपर? तुरंत कॉलेज को बताएँ; टकराव की सूचना यूनिवर्सिटी जारी करती है।"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q_en": "Is the time table the same for private and regular students?",
+   "a_en": "Often the same schedule applies, but some notices are category-specific. Read the title of the notice carefully.",
+   "q_hi": "क्या प्राइवेट और रेगुलर छात्रों का टाइम टेबल एक ही होता है?",
+   "a_hi": "अक्सर एक ही कार्यक्रम होता है, पर कुछ सूचनाएँ खास श्रेणी के लिए होती हैं। सूचना का शीर्षक ध्यान से पढ़ें।"
+  }
+ ],
+ "list_kind": "timetable",
+ "official_action": {
+  "label_en": "Time tables on uniraj.ac.in",
+  "label_hi": "uniraj.ac.in पर टाइम टेबल",
+  "url": "https://www.uniraj.ac.in/"
+ },
+ "source_url": "https://www.uniraj.ac.in/",
+ "keywords": [
+  "time table",
+  "timetable",
+  "date sheet",
+  "exam date",
+  "टाइम टेबल",
+  "समय सारणी"
+ ],
+ "published": "2026-12-21T00:00:00+05:30",
+ "updated": "2026-12-21T00:00:00+05:30",
+ "tool_html": ""
+}

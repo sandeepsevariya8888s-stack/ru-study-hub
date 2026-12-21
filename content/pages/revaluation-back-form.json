@@ -1,0 +1,50 @@
+{
+ "order": 8,
+ "slug": "revaluation-back-form",
+ "title_en": "RU revaluation and back/supplementary form: who should apply and how",
+ "title_hi": "RU पुनर्मूल्यांकन और बैक/सप्लीमेंट्री फॉर्म: किसे भरना चाहिए और कैसे",
+ "meta_en": "When revaluation helps, when a back or supplementary form is the right route, and the latest Rajasthan University notices for both.",
+ "meta_hi": "पुनर्मूल्यांकन कब फ़ायदेमंद है, कब बैक या सप्लीमेंट्री फॉर्म सही रास्ता है, और दोनों की राजस्थान यूनिवर्सिटी की ताज़ा सूचनाएँ।",
+ "sections": [
+  {
+   "h_en": "Revaluation or back paper?",
+   "h_hi": "पुनर्मूल्यांकन या बैक पेपर?",
+   "en": [
+    "- **Revaluation** suits a paper where you are confident you wrote well but marks came low or you missed passing narrowly. Marks can go up, stay, or in some schemes go down; read the notice.",
+    "- **Back / supplementary / due paper exam** is for a paper you genuinely need to rewrite. Its form comes through the exam portal on a separate notice.",
+    "- Deadlines for revaluation are short and counted from the result date. Apply quickly and keep the receipt."
+   ],
+   "hi": [
+    "- **पुनर्मूल्यांकन** तब ठीक है जब आपको भरोसा हो कि पेपर अच्छा गया पर अंक कम आए या थोड़े से अंतर से फ़ेल हुए। अंक बढ़ सकते हैं, वही रह सकते हैं, या किसी स्कीम में घट भी सकते हैं; सूचना पढ़ें।",
+    "- **बैक / सप्लीमेंट्री / ड्यू पेपर परीक्षा** उस पेपर के लिए है जिसे सच में दोबारा देना है। इसका फॉर्म अलग सूचना के साथ परीक्षा पोर्टल पर आता है।",
+    "- पुनर्मूल्यांकन की समय-सीमा छोटी होती है और रिज़ल्ट की तारीख से गिनी जाती है। जल्दी आवेदन करें और रसीद रखें।"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q_en": "Can I apply for revaluation and the supplementary exam both?",
+   "a_en": "Notices sometimes allow it. If they do, it is written in the notice; our explainer will quote it.",
+   "q_hi": "क्या पुनर्मूल्यांकन और सप्लीमेंट्री दोनों के लिए आवेदन कर सकते हैं?",
+   "a_hi": "कई बार सूचना इसकी इजाज़त देती है। अगर ऐसा है तो सूचना में लिखा होगा; हमारे पेज पर वह हूबहू मिलेगा।"
+  }
+ ],
+ "list_kind": "revaluation",
+ "official_action": {
+  "label_en": "Revaluation & back forms on univraj.org",
+  "label_hi": "univraj.org पर पुनर्मूल्यांकन और बैक फॉर्म",
+  "url": "https://www.univraj.org/"
+ },
+ "source_url": "https://www.univraj.org/",
+ "keywords": [
+  "revaluation",
+  "back paper",
+  "supplementary",
+  "supp",
+  "due paper",
+  "पुनर्मूल्यांकन"
+ ],
+ "published": "2026-12-21T00:00:00+05:30",
+ "updated": "2026-12-21T00:00:00+05:30",
+ "tool_html": ""
+}

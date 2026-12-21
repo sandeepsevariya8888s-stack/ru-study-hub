@@ -1,0 +1,131 @@
+name: Publish (scrape → fact-lock → build → gate → deploy)
+
+on:
+  schedule:
+    - cron: "17 */4 * * *"   # every 4 hours (UTC). GitHub may start scheduled jobs a few minutes late.
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ru-state            # shared with deploy/monitor so state commits never race
+  cancel-in-progress: false
+
+env:
+  PYTHONUNBUFFERED: "1"
+  GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+  GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+  OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+  OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+  GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+  GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+  TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+  TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+  ADMIN_TELEGRAM_CHAT_ID: ${{ secrets.ADMIN_TELEGRAM_CHAT_ID }}
+  CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+  CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+  INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Snapshot last-known-good state
+        run: |
+          mkdir -p /tmp/lkg && cp -r data content /tmp/lkg/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: state-lkg-${{ github.run_id }}
+          path: /tmp/lkg
+          retention-days: 14
+
+      - name: Probe source connectivity from runner
+        continue-on-error: true
+        run: python scripts/probe_sources.py
+
+      - name: Scrape official portals
+        run: python scripts/scrape.py
+
+      - name: Auto-publish (fact lock + AI fallback chain)
+        run: python scripts/publish.py
+
+      - name: Build site
+        id: build
+        run: python scripts/build.py
+
+      - name: Quality gate (self-healing quarantine)
+        id: gate
+        run: |
+          set +e
+          python scripts/quality_gate.py --quarantine; code=$?
+          if [ $code -eq 3 ]; then
+            echo "Quarantined failing articles; rebuilding"
+            python scripts/build.py && python scripts/quality_gate.py; code=$?
+          fi
+          exit $code
+
+      - name: Restore last-known-good on build/gate failure
+        if: failure() && (steps.build.outcome == 'failure' || steps.gate.outcome == 'failure')
+        run: |
+          REASON=$(python scripts/gate_summary.py)
+          rm -rf data content && cp -r /tmp/lkg/data /tmp/lkg/content .
+          python scripts/notify.py alert build_failed "Build / quality gate" "$REASON" "Read the Publish run log; fix the template/content error, then re-run Publish. Live site unchanged." || true
+
+      - name: Ensure Cloudflare Pages project exists
+        continue-on-error: true
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages project create ru-study-hub --production-branch=main
+
+      - name: Deploy to Cloudflare Pages
+        id: deploy
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist --project-name=ru-study-hub --branch=main --commit-dirty=true
+
+      - name: Health check live site
+        id: health
+        run: python scripts/health_check.py
+
+      - name: Mark last-known-good, post to Telegram, ping IndexNow
+        if: success()
+        run: |
+          python scripts/cf_rollback.py mark-good || true
+          python scripts/notify.py post
+          python scripts/indexnow.py
+          python scripts/notify.py resolve site_down
+          python scripts/notify.py resolve deploy_failed
+          python scripts/notify.py resolve build_failed
+
+      - name: Auto-rollback on failed health check
+        if: failure() && steps.health.outcome == 'failure'
+        run: |
+          python scripts/cf_rollback.py rollback || true
+          python scripts/notify.py alert site_down "Cloudflare Pages deploy" "$(python -c 'import json;print("; ".join(json.load(open("data/health.json"))["failures"]))')" "Rolled back to last-known-good. Check the new build locally (python scripts/build.py) before re-running."
+
+      - name: Alert on deploy failure
+        if: failure() && steps.deploy.outcome == 'failure'
+        run: python scripts/notify.py alert deploy_failed "wrangler pages deploy" "Deploy step failed (see run ${{ github.run_id }})" "Check CLOUDFLARE_API_TOKEN (Pages:Edit) and CLOUDFLARE_ACCOUNT_ID secrets; re-run Publish."
+
+      - name: Persist state & content
+        if: always()
+        run: |
+          git config user.name "ru-study-desk-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data content
+          git diff --cached --quiet && exit 0
+          git commit -m "chore(publish): state update $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          for i in 1 2 3; do git pull --rebase -X ours && git push && break; sleep 5; done

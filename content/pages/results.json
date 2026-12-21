@@ -1,0 +1,63 @@
+{
+ "order": 5,
+ "slug": "results",
+ "title_en": "RU results: latest declared results and how to check yours",
+ "title_hi": "RU रिज़ल्ट: ताज़ा घोषित रिज़ल्ट और अपना रिज़ल्ट कैसे देखें",
+ "meta_en": "Newly declared Rajasthan University UG, PG, semester, annual and revaluation results, with what to do next if you are marked due or absent.",
+ "meta_hi": "राजस्थान यूनिवर्सिटी के नए घोषित UG, PG, सेमेस्टर, वार्षिक और पुनर्मूल्यांकन रिज़ल्ट, और ड्यू या अनुपस्थित आने पर आगे क्या करें।",
+ "sections": [
+  {
+   "h_en": "How to check your result",
+   "h_hi": "अपना रिज़ल्ट कैसे देखें",
+   "en": [
+    "- Open [result.uniraj.ac.in](https://result.uniraj.ac.in/) and pick your exam name and year exactly as listed.",
+    "- Enter your **roll number** from the admit card of that exam (not the enrollment number).",
+    "- Save the result page as PDF. The online result is provisional until the marksheet is issued.",
+    "- Result shows 'withheld' or is missing? Usually a fee, form or practical-marks issue: contact your college first."
+   ],
+   "hi": [
+    "- [result.uniraj.ac.in](https://result.uniraj.ac.in/) खोलें और अपनी परीक्षा का नाम और साल ठीक वैसा ही चुनें जैसा लिस्ट में है।",
+    "- उसी परीक्षा के एडमिट कार्ड वाला **रोल नंबर** डालें (एनरोलमेंट नंबर नहीं)।",
+    "- रिज़ल्ट पेज PDF में सेव करें। मार्कशीट मिलने तक ऑनलाइन रिज़ल्ट अस्थायी माना जाता है।",
+    "- रिज़ल्ट 'withheld' है या दिख नहीं रहा? अक्सर फीस, फॉर्म या प्रैक्टिकल अंकों की दिक्कत होती है: पहले अपने कॉलेज से बात करें।"
+   ]
+  },
+  {
+   "h_en": "After the result",
+   "h_hi": "रिज़ल्ट के बाद",
+   "en": [
+    "Unhappy with marks: see [revaluation](/revaluation-back-form/). Due in a paper: watch the supplementary/back form notice on [exam form](/exam-form/). Converting CGPA: [calculator](/cgpa-to-percentage/)."
+   ],
+   "hi": [
+    "अंकों से संतुष्ट नहीं: [पुनर्मूल्यांकन](/revaluation-back-form/) देखें। किसी पेपर में ड्यू: [परीक्षा फॉर्म](/exam-form/) पर सप्लीमेंट्री/बैक फॉर्म की सूचना देखें। CGPA बदलना है: [कैलकुलेटर](/cgpa-to-percentage/)।"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q_en": "Why does my result show on a friend's phone but not mine?",
+   "a_en": "The result portal gets heavy traffic on result day. Retry later; there is no separate result for different devices.",
+   "q_hi": "दोस्त के फ़ोन पर रिज़ल्ट खुल रहा है, मेरे पर नहीं?",
+   "a_hi": "रिज़ल्ट वाले दिन पोर्टल पर बहुत भीड़ होती है। थोड़ी देर बाद कोशिश करें; अलग फ़ोन के लिए अलग रिज़ल्ट नहीं होता।"
+  }
+ ],
+ "list_kind": "result",
+ "official_action": {
+  "label_en": "Check result on result.uniraj.ac.in",
+  "label_hi": "result.uniraj.ac.in पर रिज़ल्ट देखें",
+  "url": "https://result.uniraj.ac.in/"
+ },
+ "source_url": "https://result.uniraj.ac.in/",
+ "keywords": [
+  "result",
+  "ba result",
+  "bsc result",
+  "bcom result",
+  "semester result",
+  "revaluation result",
+  "रिज़ल्ट"
+ ],
+ "published": "2026-12-21T00:00:00+05:30",
+ "updated": "2026-12-21T00:00:00+05:30",
+ "tool_html": ""
+}

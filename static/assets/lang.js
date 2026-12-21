@@ -1,0 +1,1 @@
+(function(){try{var l=localStorage.getItem('ruLang');if(!l){l=(navigator.language||'').toLowerCase().indexOf('hi')===0?'hi':document.documentElement.getAttribute('data-lang')||'hi';}document.documentElement.setAttribute('data-lang',l==='en'?'en':'hi');}catch(e){}})();

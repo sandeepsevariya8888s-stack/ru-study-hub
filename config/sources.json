@@ -1,0 +1,140 @@
+{
+  "user_agent": "RUStudyHubBot/1.0 (+https://ru-study-hub.pages.dev/about/; independent student portal; contact via site)",
+  "timeout_seconds": 45,
+  "max_pdf_bytes": 10485760,
+  "allowed_domains": [
+    "uniraj.ac.in",
+    "www.uniraj.ac.in",
+    "univraj.org",
+    "www.univraj.org",
+    "result.uniraj.ac.in"
+  ],
+  "sources": [
+    {
+      "id": "main",
+      "name": "University Portal (uniraj.ac.in)",
+      "pages": [
+        "https://www.uniraj.ac.in/"
+      ],
+      "kinds": [
+        "notice",
+        "circular",
+        "exam_news",
+        "timetable",
+        "syllabus",
+        "academic_calendar",
+        "revaluation"
+      ],
+      "dedupe": "url"
+    },
+    {
+      "id": "exam",
+      "name": "Exam Form & Admit Card Portal (univraj.org)",
+      "pages": [
+        "https://www.univraj.org/"
+      ],
+      "kinds": [
+        "exam_form",
+        "admit_card",
+        "payment_notice"
+      ],
+      "dedupe": "url",
+      "expected_bot_check": true,
+      "note": "univraj.org serves a Cloudflare bot check to datacenter IPs. We skip it (never bypass); students get direct buttons to the portal. Monitor stays quiet for this known wall."
+    },
+    {
+      "id": "result",
+      "name": "Result Portal (result.uniraj.ac.in)",
+      "pages": [
+        "https://result.uniraj.ac.in/"
+      ],
+      "kinds": [
+        "result"
+      ],
+      "dedupe": "title",
+      "link_must_contain": [
+        "rid="
+      ],
+      "kind_override": "result",
+      "note": "Result links carry an opaque rid token that can change between page loads, so results are deduped by normalized title. Each link opens the roll-number form on the official site."
+    }
+  ],
+  "keywords": {
+    "result": [
+      "result",
+      "परिणाम",
+      "रिजल्ट",
+      "declared",
+      "revaluation result",
+      "pre-result"
+    ],
+    "admit_card": [
+      "admit card",
+      "admit-card",
+      "प्रवेश पत्र",
+      "hall ticket"
+    ],
+    "timetable": [
+      "time table",
+      "timetable",
+      "time-table",
+      "समय सारणी",
+      "date sheet",
+      "programme"
+    ],
+    "syllabus": [
+      "syllabus",
+      "पाठ्यक्रम",
+      "nep",
+      "scheme of examination",
+      "curriculum"
+    ],
+    "exam_form": [
+      "exam form",
+      "examination form",
+      "परीक्षा फॉर्म",
+      "form date",
+      "late fee",
+      "supp",
+      "registration",
+      "back paper",
+      "due paper"
+    ],
+    "revaluation": [
+      "revaluation",
+      "पुनर्मूल्यांकन",
+      "re-evaluation",
+      "copy view",
+      "scrutiny"
+    ],
+    "academic_calendar": [
+      "academic calendar",
+      "शैक्षणिक कैलेंडर",
+      "session"
+    ],
+    "circular": [
+      "circular",
+      "notification",
+      "notice",
+      "सूचना",
+      "अधिसूचना",
+      "order",
+      "आदेश",
+      "extended",
+      "extension"
+    ]
+  },
+  "ignore_link_text": [
+    "home",
+    "contact",
+    "about",
+    "login",
+    "sitemap",
+    "gallery",
+    "tender",
+    "rti",
+    "feedback",
+    "screen reader",
+    "skip to"
+  ]
+}

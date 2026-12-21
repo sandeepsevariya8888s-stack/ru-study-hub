@@ -1,0 +1,84 @@
+{
+ "order": 1,
+ "slug": "nep-2020-syllabus",
+ "title_en": "RU NEP-2020 Syllabus: where to find it and how to read it",
+ "title_hi": "RU NEP-2020 सिलेबस: कहाँ मिलेगा और कैसे पढ़ें",
+ "meta_en": "Find the Rajasthan University NEP-2020 UG/PG semester syllabus, understand the scheme of examination, and avoid the old-vs-new syllabus mix-up.",
+ "meta_hi": "राजस्थान यूनिवर्सिटी का NEP-2020 UG/PG सेमेस्टर सिलेबस कहाँ है, स्कीम ऑफ़ एग्ज़ामिनेशन कैसे पढ़ें और पुराने-नए सिलेबस की गड़बड़ी से कैसे बचें।",
+ "sections": [
+  {
+   "h_en": "Where the syllabus lives",
+   "h_hi": "सिलेबस कहाँ मिलेगा",
+   "en": [
+    "The university publishes syllabus PDFs on its main portal, [uniraj.ac.in](https://www.uniraj.ac.in/), usually under a Syllabus or NEP-2020 section. Our updates list on this page picks up new syllabus notices automatically and links straight to the official PDF.",
+    "We never re-host the university's PDFs. If a link here breaks, the official site has moved the file; search the course name on the portal."
+   ],
+   "hi": [
+    "यूनिवर्सिटी सिलेबस की PDF अपने मुख्य पोर्टल [uniraj.ac.in](https://www.uniraj.ac.in/) पर डालती है, आम तौर पर Syllabus या NEP-2020 सेक्शन में। इस पेज की अपडेट लिस्ट नई सिलेबस सूचनाएँ अपने-आप पकड़ती है और सीधा आधिकारिक PDF खोलती है।",
+    "हम यूनिवर्सिटी की PDF अपने पास नहीं रखते। अगर यहाँ का लिंक न खुले, तो समझिए फ़ाइल आधिकारिक साइट पर दूसरी जगह गई है; पोर्टल पर कोर्स का नाम सर्च करें।"
+   ]
+  },
+  {
+   "h_en": "Read the scheme first, then the units",
+   "h_hi": "पहले स्कीम, फिर यूनिट",
+   "en": [
+    "- **Scheme of examination** (front pages): tells you papers per semester, credits, internal vs end-semester split and the minimum marks rule. Read this before the units.",
+    "- **Major / Minor / MDC / AEC / SEC / VAC**: NEP splits papers into these baskets. Check which basket your subject sits in for your semester, because the paper count differs.",
+    "- **Units**: the actual topics. Students often study an older PDF of the same subject; match the session year printed on the cover with your admission session.",
+    "- **Practicals**: science and some arts subjects carry separate practical marks; the scheme page says how they are counted."
+   ],
+   "hi": [
+    "- **स्कीम ऑफ़ एग्ज़ामिनेशन** (शुरुआती पन्ने): हर सेमेस्टर के पेपर, क्रेडिट, इंटरनल और एंड-सेमेस्टर अंकों का बँटवारा और न्यूनतम अंकों का नियम यहीं लिखा होता है। यूनिट पढ़ने से पहले इसे देखें।",
+    "- **Major / Minor / MDC / AEC / SEC / VAC**: NEP में पेपर इन हिस्सों में बँटे हैं। अपना विषय आपके सेमेस्टर में किस हिस्से में है, यह ज़रूर देखें, क्योंकि पेपरों की संख्या इसी से बदलती है।",
+    "- **यूनिट**: असली टॉपिक। अक्सर छात्र उसी विषय की पुरानी PDF पढ़ लेते हैं; कवर पर छपा सत्र अपने एडमिशन सत्र से मिलाएँ।",
+    "- **प्रैक्टिकल**: साइंस और कुछ आर्ट्स विषयों में प्रैक्टिकल के अलग अंक होते हैं; गिनती कैसे होगी, यह स्कीम वाले पन्ने पर मिलेगा।"
+   ]
+  },
+  {
+   "h_en": "Old scheme vs NEP: the common mix-up",
+   "h_hi": "पुरानी स्कीम बनाम NEP: आम गड़बड़ी",
+   "en": [
+    "If you are an ex-student or appearing in a back/due paper, you may still be on the older (annual or pre-NEP semester) scheme. Your exam form and admit card show the scheme; follow that, not your juniors' syllabus."
+   ],
+   "hi": [
+    "अगर आप पूर्व छात्र हैं या बैक/ड्यू पेपर दे रहे हैं, तो हो सकता है आप अभी भी पुरानी (वार्षिक या NEP से पहले की सेमेस्टर) स्कीम में हों। आपके परीक्षा फॉर्म और एडमिट कार्ड पर स्कीम लिखी होती है; उसी के हिसाब से पढ़ें, जूनियर्स के सिलेबस से नहीं।"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q_en": "Is the NEP syllabus the same for all colleges affiliated to RU?",
+   "a_en": "Affiliated colleges follow the university syllabus for university exams. Internal assessment patterns can vary by college, so confirm internals with your college.",
+   "q_hi": "क्या RU से जुड़े सभी कॉलेजों का NEP सिलेबस एक जैसा है?",
+   "a_hi": "यूनिवर्सिटी परीक्षा के लिए जुड़े हुए कॉलेज यूनिवर्सिटी का ही सिलेबस मानते हैं। इंटरनल असेसमेंट का तरीका कॉलेज के हिसाब से अलग हो सकता है, इसलिए इंटरनल की जानकारी अपने कॉलेज से लें।"
+  },
+  {
+   "q_en": "The syllabus PDF is in Kruti Dev and shows garbage text. What do I do?",
+   "a_en": "Open it in a PDF reader without copying the text; it displays correctly when the font renders. Copy-paste breaks because of the legacy Hindi font.",
+   "q_hi": "सिलेबस PDF में अजीब अक्षर दिख रहे हैं, क्या करूँ?",
+   "a_hi": "PDF को किसी PDF रीडर में खोलकर पढ़ें, टेक्स्ट कॉपी न करें। पुराने हिंदी फ़ॉन्ट (कृतिदेव) की वजह से कॉपी-पेस्ट करने पर अक्षर बिगड़ जाते हैं, पढ़ने में ठीक दिखते हैं।"
+  }
+ ],
+ "list_kind": "syllabus",
+ "official_action": {
+  "label_en": "Open syllabus on uniraj.ac.in",
+  "label_hi": "uniraj.ac.in पर सिलेबस खोलें",
+  "url": "https://www.uniraj.ac.in/"
+ },
+ "source_url": "https://www.uniraj.ac.in/",
+ "keywords": [
+  "syllabus",
+  "nep",
+  "ba",
+  "bsc",
+  "bcom",
+  "ma",
+  "msc",
+  "mcom",
+  "semester",
+  "पाठ्यक्रम"
+ ],
+ "published": "2026-12-21T00:00:00+05:30",
+ "updated": "2026-12-21T00:00:00+05:30",
+ "tool_html": ""
+}
