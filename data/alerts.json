@@ -14,5 +14,13 @@
     "reason": "Deploy step failed (see run 50851402609)",
     "first_seen": "2026-12-21T17:03:42+00:00",
     "suppressed": 0
+  },
+  "zero_post_streak": {
+    "active": true,
+    "last_sent": null,
+    "component": "Auto-publisher",
+    "reason": "Nothing published for 5+ days during active season (last: never).",
+    "first_seen": "2026-12-21T17:17:54+00:00",
+    "suppressed": 0
   }
 }
