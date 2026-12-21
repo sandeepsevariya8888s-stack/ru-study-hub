@@ -11,7 +11,7 @@
     "skip_ai": false,
     "hash": "f6a214f7a5fcda0c",
     "status": "held",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-21T16:59:51+00:00",
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
   },
@@ -27,7 +27,7 @@
     "skip_ai": false,
     "hash": "fb532794996c1c2e",
     "status": "held",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-21T16:59:51+00:00",
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
   },
@@ -43,7 +43,7 @@
     "skip_ai": false,
     "hash": "d790976436465901",
     "status": "held",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-21T16:59:51+00:00",
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
   }
