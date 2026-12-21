@@ -1,1 +1,10 @@
-{}
+{
+  "site_down": {
+    "active": true,
+    "last_sent": null,
+    "component": "Cloudflare Pages / live site",
+    "reason": "/ -> 200 but marker 'RU <b>Study Hub' missing; /nep-2020-syllabus/ -> 200 but marker 'disclaimer-bar' missing; /notices/ -> 200 but marker 'disclaimer-bar' missing; /status.json -> HTTP 404",
+    "first_seen": "2026-12-21T15:23:32+00:00",
+    "suppressed": 0
+  }
+}
