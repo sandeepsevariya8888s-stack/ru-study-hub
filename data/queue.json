@@ -11,7 +11,7 @@
     "skip_ai": false,
     "hash": "f6a214f7a5fcda0c",
     "status": "held",
-    "attempts": 5,
+    "attempts": 6,
     "queued_at": "2026-12-21T16:59:51+00:00",
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
   },
@@ -27,7 +27,7 @@
     "skip_ai": false,
     "hash": "fb532794996c1c2e",
     "status": "held",
-    "attempts": 5,
+    "attempts": 6,
     "queued_at": "2026-12-21T16:59:51+00:00",
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
   },
@@ -43,7 +43,7 @@
     "skip_ai": false,
     "hash": "d790976436465901",
     "status": "held",
-    "attempts": 5,
+    "attempts": 6,
     "queued_at": "2026-12-21T16:59:51+00:00",
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
   },
@@ -59,7 +59,7 @@
     "skip_ai": false,
     "hash": "112a845c8eef4218",
     "status": "held",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-22T05:02:13+00:00",
     "existing_slug": null,
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
@@ -76,26 +76,10 @@
     "skip_ai": false,
     "hash": "a2d692379cce904a",
     "status": "held",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-22T05:06:07+00:00",
     "existing_slug": null,
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
-  },
-  {
-    "title": "Departmental Ethics Committee",
-    "url": "https://uniraj.ac.in/committees/ethical/Ethics_Committee.pdf",
-    "norm_url": "https://uniraj.ac.in/committees/ethical/Ethics_Committee.pdf",
-    "source_id": "main",
-    "source_page": "https://www.uniraj.ac.in/",
-    "kind": "circular",
-    "listed_date": null,
-    "is_pdf": true,
-    "skip_ai": false,
-    "hash": "1f3608ed1bf58789",
-    "status": "amended",
-    "attempts": 0,
-    "queued_at": "2026-12-22T09:02:29+00:00",
-    "existing_slug": null
   },
   {
     "title": "A Handbook on Cyber Hygiene",
@@ -173,5 +157,36 @@
     "status": "new",
     "attempts": 0,
     "queued_at": "2026-12-22T09:04:11+00:00"
+  },
+  {
+    "title": "Tree QR Code and Geo-tag",
+    "url": "https://uniraj.ac.in/aboutus/QR-Code.pdf",
+    "norm_url": "https://uniraj.ac.in/aboutus/QR-Code.pdf",
+    "source_id": "main",
+    "source_page": "https://www.uniraj.ac.in/",
+    "kind": "circular",
+    "listed_date": null,
+    "is_pdf": true,
+    "skip_ai": false,
+    "hash": "14d820560b657f29",
+    "status": "amended",
+    "attempts": 0,
+    "queued_at": "2026-12-22T13:10:23+00:00",
+    "existing_slug": null
+  },
+  {
+    "title": "Regarding sending replies within the stipulated time limit to important letters and e-mails received from the Legislative Assembly, Department of Higher Education, and Lok Bhavan (Raj Bhavan)",
+    "url": "https://www.uniraj.ac.in/circular/circular/728-732-22.12.2026.pdf",
+    "norm_url": "https://uniraj.ac.in/circular/circular/728-732-22.12.2026.pdf",
+    "source_id": "main",
+    "source_page": "https://www.uniraj.ac.in/",
+    "kind": "circular",
+    "listed_date": null,
+    "is_pdf": true,
+    "skip_ai": false,
+    "hash": "eba89a2a21973525",
+    "status": "new",
+    "attempts": 0,
+    "queued_at": "2026-12-22T13:11:15+00:00"
   }
 ]
