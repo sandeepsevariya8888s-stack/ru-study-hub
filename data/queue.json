@@ -11,23 +11,7 @@
     "skip_ai": false,
     "hash": "f6a214f7a5fcda0c",
     "status": "held",
-    "attempts": 12,
-    "queued_at": "2026-12-21T16:59:51+00:00",
-    "last_error": "gemini: no key | openrouter: no key | groq: no key"
-  },
-  {
-    "title": "Academic Programmes",
-    "url": "https://www.uniraj.ac.in/index.php?mid=1201",
-    "norm_url": "https://uniraj.ac.in/index.php?mid=1201",
-    "source_id": "main",
-    "source_page": "https://www.uniraj.ac.in/",
-    "kind": "timetable",
-    "listed_date": null,
-    "is_pdf": false,
-    "skip_ai": false,
-    "hash": "fb532794996c1c2e",
-    "status": "held",
-    "attempts": 12,
+    "attempts": 13,
     "queued_at": "2026-12-21T16:59:51+00:00",
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
   },
@@ -43,7 +27,7 @@
     "skip_ai": false,
     "hash": "d790976436465901",
     "status": "held",
-    "attempts": 12,
+    "attempts": 13,
     "queued_at": "2026-12-21T16:59:51+00:00",
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
   },
@@ -59,7 +43,7 @@
     "skip_ai": false,
     "hash": "112a845c8eef4218",
     "status": "held",
-    "attempts": 9,
+    "attempts": 10,
     "queued_at": "2026-12-22T05:02:13+00:00",
     "existing_slug": null,
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
@@ -76,7 +60,7 @@
     "skip_ai": false,
     "hash": "e8a6a098315052ef",
     "status": "held",
-    "attempts": 5,
+    "attempts": 6,
     "queued_at": "2026-12-22T09:04:01+00:00",
     "existing_slug": null,
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
@@ -93,7 +77,7 @@
     "skip_ai": false,
     "hash": "1af8d474ba606c5f",
     "status": "held",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-22T09:04:04+00:00",
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
   },

@@ -1,6 +1,6 @@
 {
-  "consecutive_failed_runs": 12,
-  "last_run": "2026-12-23T13:18:58+00:00",
+  "consecutive_failed_runs": 13,
+  "last_run": "2026-12-23T17:15:13+00:00",
   "runs": [
     {
       "at": "2026-12-21T17:03:31+00:00",
@@ -109,16 +109,21 @@
       "listed_only": 0,
       "fallbacks": 6,
       "failed": true
+    },
+    {
+      "at": "2026-12-23T17:15:13+00:00",
+      "published": 0,
+      "results_posted": 0,
+      "held": 5,
+      "listed_only": 1,
+      "fallbacks": 5,
+      "failed": true
     }
   ],
   "last_published": [],
   "last_fallbacks": [
     {
       "title": "Result",
-      "log": "gemini: no key | openrouter: no key | groq: no key"
-    },
-    {
-      "title": "Academic Programmes",
       "log": "gemini: no key | openrouter: no key | groq: no key"
     },
     {
@@ -140,7 +145,6 @@
   ],
   "last_held": [
     "Result",
-    "Academic Programmes",
     "Academic Calendar",
     "Institutional Ethics Committee",
     "Anti Ragging Affidavit",
