@@ -16,18 +16,19 @@
     "suppressed": 0
   },
   "zero_post_streak": {
-    "active": true,
+    "active": false,
     "last_sent": null,
     "component": "Auto-publisher",
     "reason": "Nothing published for 5+ days during active season (last: never).",
     "first_seen": "2026-12-21T17:17:54+00:00",
-    "suppressed": 0
+    "suppressed": 0,
+    "resolved_at": "2026-12-24T22:13:56+00:00"
   },
   "publisher_failing": {
     "active": true,
     "last_sent": null,
     "component": "Auto-publisher (AI chain)",
-    "reason": "19 consecutive runs with every AI provider failing. Last: gemini: no key | openrouter: no key | groq: no key",
+    "reason": "20 consecutive runs with every AI provider failing. Last: gemini: no key | openrouter: no key | groq: no key",
     "first_seen": "2026-12-21T21:16:53+00:00",
     "suppressed": 0
   },
