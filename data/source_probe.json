@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-25T08:56:34+00:00",
-  "runner": "GitHub Actions 1000000108",
+  "at": "2026-12-25T12:56:45+00:00",
+  "runner": "GitHub Actions 1000000113",
   "results": {
-    "https://www.uniraj.ac.in/": "HTTP 200, 164169 bytes, 49.0s",
-    "https://www.univraj.org/": "HTTP 200, 1221 bytes, 0.7s",
-    "https://result.uniraj.ac.in/": "HTTP 200, 1670007 bytes, 161.4s"
+    "https://www.uniraj.ac.in/": "ConnectionError, 2.3s",
+    "https://www.univraj.org/": "HTTP 200, 1221 bytes, 0.8s",
+    "https://result.uniraj.ac.in/": "HTTP 200, 1670002 bytes, 158.1s"
   }
 }
