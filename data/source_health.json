@@ -1,23 +1,23 @@
 {
   "main": {
     "name": "University Portal (uniraj.ac.in)",
-    "last_run": "2026-12-25T12:59:47+00:00",
-    "last_success": "2026-12-25T12:59:47+00:00",
+    "last_run": "2026-12-25T16:52:32+00:00",
+    "last_success": "2026-12-25T16:52:32+00:00",
     "last_count": 58,
     "consecutive_empty": 0
   },
   "exam": {
     "name": "Exam Form & Admit Card Portal (univraj.org)",
-    "last_run": "2026-12-25T12:59:48+00:00",
-    "consecutive_empty": 24,
+    "last_run": "2026-12-25T16:52:32+00:00",
+    "consecutive_empty": 25,
     "last_error": "robots.txt disallows https://www.univraj.org/",
     "first_failure": "2026-12-21T16:57:25+00:00"
   },
   "result": {
     "name": "Result Portal (result.uniraj.ac.in)",
-    "last_run": "2026-12-25T13:02:51+00:00",
-    "last_success": "2026-12-25T13:02:51+00:00",
-    "last_count": 4680,
+    "last_run": "2026-12-25T16:54:48+00:00",
+    "last_success": "2026-12-25T16:54:48+00:00",
+    "last_count": 4679,
     "consecutive_empty": 0
   }
 }
