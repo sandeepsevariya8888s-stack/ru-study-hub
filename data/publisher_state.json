@@ -1,6 +1,6 @@
 {
-  "consecutive_failed_runs": 21,
-  "last_run": "2026-12-25T01:25:29+00:00",
+  "consecutive_failed_runs": 22,
+  "last_run": "2026-12-25T05:27:49+00:00",
   "runs": [
     {
       "at": "2026-12-21T17:03:31+00:00",
@@ -190,6 +190,15 @@
       "listed_only": 4,
       "fallbacks": 2,
       "failed": true
+    },
+    {
+      "at": "2026-12-25T05:27:49+00:00",
+      "published": 0,
+      "results_posted": 0,
+      "held": 4,
+      "listed_only": 2,
+      "fallbacks": 4,
+      "failed": true
     }
   ],
   "last_published": [],
@@ -201,11 +210,21 @@
     {
       "title": "Institutional Ethics Committee",
       "log": "gemini: no key | openrouter: no key | groq: no key"
+    },
+    {
+      "title": "Student Group Insurance Form",
+      "log": "gemini: no key | openrouter: no key | groq: no key"
+    },
+    {
+      "title": "(Brochure)",
+      "log": "gemini: no key | openrouter: no key | groq: no key"
     }
   ],
   "last_held": [
     "Result",
-    "Institutional Ethics Committee"
+    "Institutional Ethics Committee",
+    "Student Group Insurance Form",
+    "(Brochure)"
   ],
   "last_failure_reason": "gemini: no key | openrouter: no key | groq: no key",
   "last_publish": "2026-12-24T21:15:58+00:00"
