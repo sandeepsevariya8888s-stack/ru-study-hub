@@ -1,6 +1,6 @@
 {
-  "consecutive_failed_runs": 27,
-  "last_run": "2026-12-26T01:38:08+00:00",
+  "consecutive_failed_runs": 28,
+  "last_run": "2026-12-26T05:13:51+00:00",
   "runs": [
     {
       "at": "2026-12-21T17:03:31+00:00",
@@ -244,6 +244,15 @@
       "listed_only": 2,
       "fallbacks": 4,
       "failed": true
+    },
+    {
+      "at": "2026-12-26T05:13:51+00:00",
+      "published": 0,
+      "results_posted": 0,
+      "held": 4,
+      "listed_only": 2,
+      "fallbacks": 4,
+      "failed": true
     }
   ],
   "last_published": [],
@@ -261,7 +270,7 @@
       "log": "gemini: no key | openrouter: no key | groq: no key"
     },
     {
-      "title": "Institutional Ethics Committee",
+      "title": "Anti Ragging Affidavit",
       "log": "gemini: no key | openrouter: no key | groq: no key"
     }
   ],
@@ -269,7 +278,7 @@
     "Result",
     "Student Group Insurance Form",
     "(Brochure)",
-    "Institutional Ethics Committee"
+    "Anti Ragging Affidavit"
   ],
   "last_failure_reason": "gemini: no key | openrouter: no key | groq: no key",
   "last_publish": "2026-12-26T01:38:08+00:00"
