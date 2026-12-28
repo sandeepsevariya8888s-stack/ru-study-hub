@@ -11,8 +11,24 @@
     "skip_ai": false,
     "hash": "f6a214f7a5fcda0c",
     "status": "held",
-    "attempts": 43,
+    "attempts": 44,
     "queued_at": "2026-12-21T16:59:51+00:00",
+    "last_error": "gemini: no key | openrouter: no key | groq: no key"
+  },
+  {
+    "title": "Under the National Education Policy-2020, kindly make available, at the earliest, the course/subject-wise list of students registered in the seventh semester for the academic session 2026-27.",
+    "url": "https://www.uniraj.ac.in/circular/notice/2106-26-12-2026.pdf",
+    "norm_url": "https://uniraj.ac.in/circular/notice/2106-26-12-2026.pdf",
+    "source_id": "main",
+    "source_page": "https://www.uniraj.ac.in/",
+    "kind": "academic_calendar",
+    "listed_date": null,
+    "is_pdf": true,
+    "skip_ai": false,
+    "hash": "e8500c92c922c653",
+    "status": "held",
+    "attempts": 1,
+    "queued_at": "2026-12-28T20:56:25+00:00",
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
   }
 ]
