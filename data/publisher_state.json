@@ -1,6 +1,6 @@
 {
-  "consecutive_failed_runs": 39,
-  "last_run": "2026-12-28T01:42:56+00:00",
+  "consecutive_failed_runs": 40,
+  "last_run": "2026-12-28T05:35:05+00:00",
   "runs": [
     {
       "at": "2026-12-21T17:03:31+00:00",
@@ -352,6 +352,15 @@
       "listed_only": 4,
       "fallbacks": 1,
       "failed": true
+    },
+    {
+      "at": "2026-12-28T05:35:05+00:00",
+      "published": 0,
+      "results_posted": 0,
+      "held": 3,
+      "listed_only": 3,
+      "fallbacks": 3,
+      "failed": true
     }
   ],
   "last_published": [],
@@ -359,10 +368,20 @@
     {
       "title": "Result",
       "log": "gemini: no key | openrouter: no key | groq: no key"
+    },
+    {
+      "title": "Institutional Ethics Committee",
+      "log": "gemini: no key | openrouter: no key | groq: no key"
+    },
+    {
+      "title": "Anti Ragging Affidavit",
+      "log": "gemini: no key | openrouter: no key | groq: no key"
     }
   ],
   "last_held": [
-    "Result"
+    "Result",
+    "Institutional Ethics Committee",
+    "Anti Ragging Affidavit"
   ],
   "last_failure_reason": "gemini: no key | openrouter: no key | groq: no key",
   "last_publish": "2026-12-26T01:38:08+00:00"
