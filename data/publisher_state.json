@@ -1,6 +1,6 @@
 {
-  "consecutive_failed_runs": 38,
-  "last_run": "2026-12-27T21:00:56+00:00",
+  "consecutive_failed_runs": 39,
+  "last_run": "2026-12-28T01:42:56+00:00",
   "runs": [
     {
       "at": "2026-12-21T17:03:31+00:00",
@@ -343,6 +343,15 @@
       "listed_only": 4,
       "fallbacks": 2,
       "failed": true
+    },
+    {
+      "at": "2026-12-28T01:42:56+00:00",
+      "published": 0,
+      "results_posted": 0,
+      "held": 1,
+      "listed_only": 4,
+      "fallbacks": 1,
+      "failed": true
     }
   ],
   "last_published": [],
@@ -350,15 +359,10 @@
     {
       "title": "Result",
       "log": "gemini: no key | openrouter: no key | groq: no key"
-    },
-    {
-      "title": "Anti Ragging Affidavit",
-      "log": "gemini: no key | openrouter: no key | groq: no key"
     }
   ],
   "last_held": [
-    "Result",
-    "Anti Ragging Affidavit"
+    "Result"
   ],
   "last_failure_reason": "gemini: no key | openrouter: no key | groq: no key",
   "last_publish": "2026-12-26T01:38:08+00:00"
