@@ -11,7 +11,7 @@
     "skip_ai": false,
     "hash": "f6a214f7a5fcda0c",
     "status": "held",
-    "attempts": 48,
+    "attempts": 49,
     "queued_at": "2026-12-21T16:59:51+00:00",
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
   },
@@ -27,7 +27,7 @@
     "skip_ai": false,
     "hash": "e8500c92c922c653",
     "status": "held",
-    "attempts": 5,
+    "attempts": 6,
     "queued_at": "2026-12-28T20:56:25+00:00",
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
   },
@@ -43,7 +43,7 @@
     "skip_ai": false,
     "hash": "112a845c8eef4218",
     "status": "held",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-29T09:06:37+00:00",
     "existing_slug": null,
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
@@ -60,7 +60,7 @@
     "skip_ai": false,
     "hash": "a50fdc9e6c652ca6",
     "status": "held",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-29T09:12:02+00:00",
     "existing_slug": null,
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
@@ -76,26 +76,11 @@
     "is_pdf": true,
     "skip_ai": false,
     "hash": "a2d692379cce904a",
-    "status": "amended",
-    "attempts": 0,
+    "status": "held",
+    "attempts": 1,
     "queued_at": "2026-12-29T09:12:37+00:00",
-    "existing_slug": null
-  },
-  {
-    "title": "Submission of the list of employees assigned to BLO, election, SIR, and census.",
-    "url": "https://www.uniraj.ac.in/circular/circular/7891-7971-26-12-2026.pdf",
-    "norm_url": "https://uniraj.ac.in/circular/circular/7891-7971-26-12-2026.pdf",
-    "source_id": "main",
-    "source_page": "https://www.uniraj.ac.in/",
-    "kind": "circular",
-    "listed_date": null,
-    "is_pdf": true,
-    "skip_ai": false,
-    "hash": "f75498be9346dd79",
-    "status": "amended",
-    "attempts": 0,
-    "queued_at": "2026-12-29T09:14:03+00:00",
-    "existing_slug": null
+    "existing_slug": null,
+    "last_error": "gemini: no key | openrouter: no key | groq: no key"
   },
   {
     "title": "Important Information Regarding Correction in Exam Application Forms (Semester I/III/V, Dec 2026) Following Revaluation Results.",
@@ -271,5 +256,20 @@
     "attempts": 0,
     "queued_at": "2026-12-29T13:06:10+00:00",
     "existing_slug": null
+  },
+  {
+    "title": "Date extended notification filling exam form for PG & Professional courses session 2026-27. (Special Oppurtunity)",
+    "url": "https://www.uniraj.ac.in/circular/notice/2320-29.12.2026.pdf",
+    "norm_url": "https://uniraj.ac.in/circular/notice/2320-29.12.2026.pdf",
+    "source_id": "main",
+    "source_page": "https://www.uniraj.ac.in/",
+    "kind": "exam_form",
+    "listed_date": null,
+    "is_pdf": true,
+    "skip_ai": false,
+    "hash": "3fe4f3549bd5c337",
+    "status": "new",
+    "attempts": 0,
+    "queued_at": "2026-12-29T17:08:35+00:00"
   }
 ]

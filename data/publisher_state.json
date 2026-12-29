@@ -1,6 +1,6 @@
 {
-  "consecutive_failed_runs": 48,
-  "last_run": "2026-12-29T13:18:43+00:00",
+  "consecutive_failed_runs": 49,
+  "last_run": "2026-12-29T17:15:58+00:00",
   "runs": [
     {
       "at": "2026-12-21T17:03:31+00:00",
@@ -433,6 +433,15 @@
       "listed_only": 2,
       "fallbacks": 4,
       "failed": true
+    },
+    {
+      "at": "2026-12-29T17:15:58+00:00",
+      "published": 0,
+      "results_posted": 0,
+      "held": 5,
+      "listed_only": 1,
+      "fallbacks": 5,
+      "failed": true
     }
   ],
   "last_published": [],
@@ -452,13 +461,18 @@
     {
       "title": "Anti Ragging Affidavit",
       "log": "gemini: no key | openrouter: no key | groq: no key"
+    },
+    {
+      "title": "Student Group Insurance Form",
+      "log": "gemini: no key | openrouter: no key | groq: no key"
     }
   ],
   "last_held": [
     "Result",
     "Under the National Education Policy-2020, kindly make available, at the earliest, the course/subject-wise list of students registered in the seventh semester for the academic session 2026-27.",
     "Institutional Ethics Committee",
-    "Anti Ragging Affidavit"
+    "Anti Ragging Affidavit",
+    "Student Group Insurance Form"
   ],
   "last_failure_reason": "gemini: no key | openrouter: no key | groq: no key",
   "last_publish": "2026-12-26T01:38:08+00:00"
