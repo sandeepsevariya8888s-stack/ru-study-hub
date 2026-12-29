@@ -11,7 +11,7 @@
     "skip_ai": false,
     "hash": "f6a214f7a5fcda0c",
     "status": "held",
-    "attempts": 49,
+    "attempts": 50,
     "queued_at": "2026-12-21T16:59:51+00:00",
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
   },
@@ -27,7 +27,7 @@
     "skip_ai": false,
     "hash": "e8500c92c922c653",
     "status": "held",
-    "attempts": 6,
+    "attempts": 7,
     "queued_at": "2026-12-28T20:56:25+00:00",
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
   },
@@ -43,7 +43,7 @@
     "skip_ai": false,
     "hash": "112a845c8eef4218",
     "status": "held",
-    "attempts": 3,
+    "attempts": 4,
     "queued_at": "2026-12-29T09:06:37+00:00",
     "existing_slug": null,
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
@@ -60,7 +60,7 @@
     "skip_ai": false,
     "hash": "a50fdc9e6c652ca6",
     "status": "held",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-29T09:12:02+00:00",
     "existing_slug": null,
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
@@ -77,26 +77,10 @@
     "skip_ai": false,
     "hash": "a2d692379cce904a",
     "status": "held",
-    "attempts": 1,
+    "attempts": 2,
     "queued_at": "2026-12-29T09:12:37+00:00",
     "existing_slug": null,
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
-  },
-  {
-    "title": "Important Information Regarding Correction in Exam Application Forms (Semester I/III/V, Dec 2026) Following Revaluation Results.",
-    "url": "https://www.uniraj.ac.in/circular/notice/1967-24-12-2026.pdf",
-    "norm_url": "https://uniraj.ac.in/circular/notice/1967-24-12-2026.pdf",
-    "source_id": "main",
-    "source_page": "https://www.uniraj.ac.in/",
-    "kind": "result",
-    "listed_date": null,
-    "is_pdf": true,
-    "skip_ai": false,
-    "hash": "99f8e604c42bad1d",
-    "status": "amended",
-    "attempts": 0,
-    "queued_at": "2026-12-29T09:14:10+00:00",
-    "existing_slug": null
   },
   {
     "title": "Nationwide Constitution Quiz and Elocution Championship on Dr. B.R. Ambedkar's Vision and Contributions in Nation Building. IMPLEMENTATION ROADMAP",
@@ -271,5 +255,21 @@
     "status": "new",
     "attempts": 0,
     "queued_at": "2026-12-29T17:08:35+00:00"
+  },
+  {
+    "title": "A Handbook on Cyber Hygiene",
+    "url": "https://www.uniraj.ac.in/act-rules/A_Handbook_on_Basics_of_Cyber_Hygiene_October_29,_2024.pdf",
+    "norm_url": "https://uniraj.ac.in/act-rules/A_Handbook_on_Basics_of_Cyber_Hygiene_October_29,_2024.pdf",
+    "source_id": "main",
+    "source_page": "https://www.uniraj.ac.in/",
+    "kind": "circular",
+    "listed_date": null,
+    "is_pdf": true,
+    "skip_ai": false,
+    "hash": "3ca95cd9b94a3206",
+    "status": "amended",
+    "attempts": 0,
+    "queued_at": "2026-12-29T20:59:08+00:00",
+    "existing_slug": null
   }
 ]
