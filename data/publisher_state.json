@@ -1,6 +1,6 @@
 {
-  "consecutive_failed_runs": 53,
-  "last_run": "2026-12-30T09:19:12+00:00",
+  "consecutive_failed_runs": 54,
+  "last_run": "2026-12-30T13:27:07+00:00",
   "runs": [
     {
       "at": "2026-12-21T17:03:31+00:00",
@@ -472,6 +472,15 @@
     },
     {
       "at": "2026-12-30T09:19:12+00:00",
+      "published": 0,
+      "results_posted": 0,
+      "held": 1,
+      "listed_only": 5,
+      "fallbacks": 1,
+      "failed": true
+    },
+    {
+      "at": "2026-12-30T13:27:07+00:00",
       "published": 0,
       "results_posted": 0,
       "held": 1,
