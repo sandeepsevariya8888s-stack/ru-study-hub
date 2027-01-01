@@ -11,7 +11,7 @@
     "skip_ai": false,
     "hash": "f6a214f7a5fcda0c",
     "status": "held",
-    "attempts": 66,
+    "attempts": 67,
     "queued_at": "2026-12-21T16:59:51+00:00",
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
   },
@@ -27,7 +27,7 @@
     "skip_ai": false,
     "hash": "112a845c8eef4218",
     "status": "held",
-    "attempts": 5,
+    "attempts": 6,
     "queued_at": "2026-12-31T17:01:06+00:00",
     "existing_slug": null,
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
@@ -44,56 +44,10 @@
     "skip_ai": false,
     "hash": "e8500c92c922c653",
     "status": "held",
-    "attempts": 2,
+    "attempts": 3,
     "queued_at": "2026-12-31T17:02:20+00:00",
     "existing_slug": null,
     "last_error": "gemini: no key | openrouter: no key | groq: no key"
-  },
-  {
-    "title": "Nationwide Constitution Quiz and Elocution Championship on Dr. B.R. Ambedkar's Vision and Contributions in Nation Building. IMPLEMENTATION ROADMAP",
-    "url": "https://www.uniraj.ac.in/circular/notice/350-24-12-2026.pdf",
-    "norm_url": "https://uniraj.ac.in/circular/notice/350-24-12-2026.pdf",
-    "source_id": "main",
-    "source_page": "https://www.uniraj.ac.in/",
-    "kind": "circular",
-    "listed_date": null,
-    "is_pdf": true,
-    "skip_ai": false,
-    "hash": "c01482b5ab797d4d",
-    "status": "amended",
-    "attempts": 0,
-    "queued_at": "2026-12-31T17:02:21+00:00",
-    "existing_slug": null
-  },
-  {
-    "title": "Notice regarding filling of Examination form 2027 (Annual Scheme)",
-    "url": "https://www.uniraj.ac.in/circular/notice/2598-31.12.2026.pdf",
-    "norm_url": "https://uniraj.ac.in/circular/notice/2598-31.12.2026.pdf",
-    "source_id": "main",
-    "source_page": "https://www.uniraj.ac.in/",
-    "kind": "exam_form",
-    "listed_date": null,
-    "is_pdf": true,
-    "skip_ai": false,
-    "hash": "2fe0499c604213a4",
-    "status": "new",
-    "attempts": 0,
-    "queued_at": "2026-12-31T17:02:27+00:00"
-  },
-  {
-    "title": "Office Order for appointment of Head, Department of Chemistry, UoR, Jaipur.",
-    "url": "https://www.uniraj.ac.in/circular/circular/10498dec31-26.pdf",
-    "norm_url": "https://uniraj.ac.in/circular/circular/10498dec31-26.pdf",
-    "source_id": "main",
-    "source_page": "https://www.uniraj.ac.in/",
-    "kind": "circular",
-    "listed_date": null,
-    "is_pdf": true,
-    "skip_ai": false,
-    "hash": "f5be0983dcdd756c",
-    "status": "new",
-    "attempts": 0,
-    "queued_at": "2026-12-31T17:02:27+00:00"
   },
   {
     "title": "Office order regarding Co-ordinator, College Development Council (CDC), University of Rajasthan, Jaipur.",
@@ -490,6 +444,22 @@
     "status": "amended",
     "attempts": 0,
     "queued_at": "2027-01-01T13:01:57+00:00",
+    "existing_slug": null
+  },
+  {
+    "title": "Tree QR Code and Geo-tag",
+    "url": "https://uniraj.ac.in/aboutus/QR-Code.pdf",
+    "norm_url": "https://uniraj.ac.in/aboutus/QR-Code.pdf",
+    "source_id": "main",
+    "source_page": "https://www.uniraj.ac.in/",
+    "kind": "circular",
+    "listed_date": null,
+    "is_pdf": true,
+    "skip_ai": false,
+    "hash": "14d820560b657f29",
+    "status": "amended",
+    "attempts": 0,
+    "queued_at": "2027-01-01T16:58:08+00:00",
     "existing_slug": null
   }
 ]
