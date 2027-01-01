@@ -1,16 +1,7 @@
 {
-  "consecutive_failed_runs": 62,
-  "last_run": "2026-12-31T21:08:46+00:00",
+  "consecutive_failed_runs": 63,
+  "last_run": "2027-01-01T01:37:55+00:00",
   "runs": [
-    {
-      "at": "2026-12-22T01:15:36+00:00",
-      "published": 0,
-      "results_posted": 0,
-      "held": 3,
-      "listed_only": 0,
-      "fallbacks": 3,
-      "failed": true
-    },
     {
       "at": "2026-12-22T05:19:52+00:00",
       "published": 0,
@@ -541,6 +532,15 @@
       "listed_only": 3,
       "fallbacks": 3,
       "failed": true
+    },
+    {
+      "at": "2027-01-01T01:37:55+00:00",
+      "published": 0,
+      "results_posted": 0,
+      "held": 5,
+      "listed_only": 1,
+      "fallbacks": 5,
+      "failed": true
     }
   ],
   "last_published": [],
@@ -556,12 +556,22 @@
     {
       "title": "Institutional Ethics Committee",
       "log": "gemini: no key | openrouter: no key | groq: no key"
+    },
+    {
+      "title": "Student Group Insurance Form",
+      "log": "gemini: no key | openrouter: no key | groq: no key"
+    },
+    {
+      "title": "Notification regarding filling of examination application forms for the candidates of Postgraduate/Professional First Semester under the Grading/Non-grading System (Regular/Ex-Student) and Annual System (Regular/Ex-Student/Non-Collegiate) for the academic session 2026-2027.",
+      "log": "gemini: no key | openrouter: no key | groq: no key"
     }
   ],
   "last_held": [
     "Result",
     "The third-semester examinations for postgraduate/professional courses will commence soon. In this regard, examination admit cards will shortly be uploaded to the websites www.univraj.org and https://erp.univraj.org",
-    "Institutional Ethics Committee"
+    "Institutional Ethics Committee",
+    "Student Group Insurance Form",
+    "Notification regarding filling of examination application forms for the candidates of Postgraduate/Professional First Semester under the Grading/Non-grading System (Regular/Ex-Student) and Annual System (Regular/Ex-Student/Non-Collegiate) for the academic session 2026-2027."
   ],
   "last_failure_reason": "gemini: no key | openrouter: no key | groq: no key",
   "last_publish": "2026-12-30T17:09:58+00:00"
